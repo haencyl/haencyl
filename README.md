@@ -6,7 +6,7 @@ Also I like gaming, a lot.
 ## setup
 
 **OS:** [CachyOS](https://cachyos.org/) · **Editor:** [Zed](https://zed.dev/) · **Shell:** [fish](https://fishshell.com/)  
-**CPU:** Ryzen 5 5600X · **GPU:** RTX 3060 Ti · **RAM:** 16GB
+**CPU:** Ryzen 5 5600X · **GPU:** RTX 5070 · **RAM:** 16GB
 
 ## interests
 
